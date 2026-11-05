@@ -1,7 +1,7 @@
-[gd_scene load_steps=15 format=3 uid="uid://crmem3e0xmauo"]
+[gd_scene load_steps=15 format=3 uid="uid://ci2b70802hhv3"]
 
 [ext_resource type="Texture2D" uid="uid://xforuwghdvr" path="res://Assets/Sprites/masa_arkaplan.png" id="1_7wfat"]
-[ext_resource type="Script" uid="uid://b1rc7j8ygsspk" path="res://oyun_sahnesi.gd" id="1_nj5gf"]
+[ext_resource type="Script" path="res://oyun_sahnesi.gd" id="1_nj5gf"]
 [ext_resource type="Texture2D" uid="uid://c1m7nravp4wo1" path="res://Assets/Sprites/makine_gövde.png" id="2_w5ari"]
 [ext_resource type="Texture2D" uid="uid://diwi3li505agd" path="res://Assets/Sprites/buton_yesil_up.png" id="3_nux3i"]
 [ext_resource type="Texture2D" uid="uid://4xhikih1awey" path="res://Assets/Sprites/buton_yesil_down.png" id="4_sp2cs"]
@@ -9,7 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://dgg42fduhsasc" path="res://Assets/Sprites/buton_kirmizi_down.png" id="6_84k88"]
 [ext_resource type="Texture2D" uid="uid://4v6bx8s6q311" path="res://Assets/Sprites/ampul_sonuk.png" id="7_84k88"]
 [ext_resource type="Texture2D" uid="uid://y718tl8ytfnq" path="res://Assets/Sprites/el_normal.png" id="8_nj5gf"]
-[ext_resource type="Script" uid="uid://cdfxm3q0fkvmt" path="res://el_imleci.gd" id="9_0hc6q"]
+[ext_resource type="Script" path="res://el_imleci.gd" id="9_0hc6q"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_nj5gf"]
 font_size = 32
